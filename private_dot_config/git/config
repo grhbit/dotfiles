@@ -1,19 +1,20 @@
-# vim: ft=gitconfig
-[user]
-    email = {{ .email }}
-    name = {{ .name }}
-
 [core]
     precomposeunicode = true
     quotepath = false
     ignorecase = false
     pager = delta
 
+[gpg]
+    format = ssh
+
+[init]
+    defaultBranch = main
+
 [interactive]
     diffFilter = delta --color-only
 
 [log]
-    date = iso
+    date = iso-strict
 
 [push]
     default = simple
@@ -30,3 +31,6 @@
 
 [merge]
     conflictstyle = zdiff3
+
+[include]
+    path = ./user.config
