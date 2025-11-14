@@ -1,10 +1,8 @@
 # vim: ft=toml
-{{ $email := promptString "email" -}}
-{{ $name := promptString "name" -}}
-
-[data]
-email = "{{ $email }}"
-name = "{{ $name }}"
+[data.git.user]
+email = "g.passcode@gmail.com"
+name = "Gwon Seonggwang"
+signingkey = "key::sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIDW+5OZNL+rcBXqtiTOpmgVdzxhaF5/AXIAYsRnSPZpgAAAABHNzaDo="
 
 [update]
 apply = false
