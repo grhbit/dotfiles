@@ -2,15 +2,16 @@ local wezterm = require("wezterm")
 local config = wezterm.config_builder()
 
 config.font_size = 15.0
-config.font = wezterm.font_with_fallback({
-    "Sarasa Term J",
-})
+config.font = wezterm.font_with_fallback {
+    { family = "Sarasa Term J" },
+    "Symbols Nerd Font Mono",
+}
 config.initial_cols = 140
 config.initial_rows = 40
 config.cell_width = 0.85
 config.line_height = 0.85
 config.color_scheme = "GruvboxDark"
-config.window_decorations = 'RESIZE | INTEGRATED_BUTTONS | MACOS_FORCE_DISABLE_SHADOW'
+config.window_decorations = 'RESIZE | INTEGRATED_BUTTONS'
 config.window_padding = {
     left = 8,
     right = 8,
