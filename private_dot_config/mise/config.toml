@@ -4,6 +4,7 @@ deno = "latest"
 go = "latest"
 node = "lts"
 python = "latest"
+rust = "latest"
 "aqua:astral-sh/ruff" = "latest"
 "aqua:astral-sh/uv" = "latest"
 
@@ -13,7 +14,7 @@ python = "latest"
 "aqua:starship/starship" = "latest"
 
 [settings]
-idiomatic_version_file = true
+idiomatic_version_file_enable_tools = ["node", "python"]
 
 always_keep_download = false
 always_keep_install = false
