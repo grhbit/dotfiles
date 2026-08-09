@@ -66,6 +66,7 @@ disabled = false
 
 [kubernetes]
 disabled = false
+format = "[$symbol$cluster (\\($namespace\\))]($style)"
 
 [nodejs]
 disabled = false
