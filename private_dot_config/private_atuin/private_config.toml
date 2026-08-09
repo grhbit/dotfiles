@@ -29,7 +29,7 @@ auto_sync = false
 update_check = false
 
 ## address of the sync server
-sync_address = ""
+sync_address = "https://atuin.invalid"
 
 ## how often to sync history. note that this is only triggered when a command
 ## is ran, so sync intervals may well be longer
