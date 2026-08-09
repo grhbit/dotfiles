@@ -42,10 +42,6 @@ fi
 
 if (( $+commands[mise] )); then
   source <(mise activate zsh)
-else
-  install_mise() {
-    wget --https-only -q -O - https://mise.run | sh
-  }
 fi
 
 if (( $+commands[vivid] )); then
