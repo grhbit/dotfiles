@@ -29,8 +29,22 @@
 [diff]
     algorithm = histogram
 
+[fetch]
+    fsckobjects = true
+
+[transfer]
+    fsckobjects = true
+
+[receive]
+    fsckobjects = true
+
 [merge]
     conflictstyle = zdiff3
+
+[alias]
+    dlog = -c diff.external=difft log --ext-diff
+    dshow = -c diff.external=difft show --ext-diff
+    ddiff = -c diff.external=difft diff
 
 [include]
     path = ./user.config
