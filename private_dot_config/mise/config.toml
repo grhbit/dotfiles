@@ -5,11 +5,8 @@ go = "latest"
 node = "lts"
 python = "latest"
 rust = "latest"
-"aqua:astral-sh/ruff" = "latest"
-"aqua:astral-sh/uv" = "latest"
-
-# Essential
 "aqua:ajeetdsouza/zoxide" = "latest"
+"aqua:astral-sh/uv" = "latest"
 "aqua:dandavison/delta" = "latest"
 "aqua:starship/starship" = "latest"
 
