@@ -9,6 +9,7 @@ rust = "latest"
 "aqua:astral-sh/uv" = "latest"
 "aqua:dandavison/delta" = "latest"
 "aqua:starship/starship" = "latest"
+"aqua:Wilfred/difftastic" = "latest"
 
 [settings]
 idiomatic_version_file_enable_tools = ["node", "python"]
