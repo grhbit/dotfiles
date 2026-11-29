@@ -209,29 +209,6 @@ checksum_source = "mise-versions"
 url = "https://github.com/microsoft/edit/releases/download/v2.0.0/edit-2.0.0-x86_64-windows.zip"
 url_api = "https://api.github.com/repos/microsoft/edit/releases/assets/407512630"
 
-[[tools."aqua:neovim/neovim"]]
-version = "0.12.6"
-backend = "aqua:neovim/neovim"
-specifiers = ["latest"]
-
-[tools."aqua:neovim/neovim"."platforms.linux-x64"]
-checksum = "sha256:474430d53e6264f6d6dd18db42d6dc9df3a1b56ca9e88a325bbf860e1a811d87"
-checksum_source = "mise-versions"
-url = "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-x86_64.tar.gz"
-url_api = "https://api.github.com/repos/neovim/neovim/releases/assets/625399155"
-
-[tools."aqua:neovim/neovim"."platforms.macos-arm64"]
-checksum = "sha256:1dbd148222b051ba6c307c4d17a318ed083df018a4f6a5a0ce46955ffc9ab87b"
-checksum_source = "mise-versions"
-url = "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-macos-arm64.tar.gz"
-url_api = "https://api.github.com/repos/neovim/neovim/releases/assets/625399162"
-
-[tools."aqua:neovim/neovim"."platforms.windows-x64"]
-checksum = "sha256:4e12b7103b601ffc8f25954b4da100f339faa73dccb69a5b135e897fa3d893ed"
-checksum_source = "mise-versions"
-url = "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-win64.zip"
-url_api = "https://api.github.com/repos/neovim/neovim/releases/assets/625399221"
-
 [[tools."aqua:sigstore/cosign"]]
 version = "3.1.6"
 backend = "aqua:sigstore/cosign"
