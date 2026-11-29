@@ -1,0 +1,4 @@
+[".local/share/zim/zimfw.zsh"]
+type = "file"
+url = "https://github.com/zimfw/zimfw/releases/download/v1.21.1/zimfw.zsh"
+checksum.sha256 = "486a3b5a6659a0eb3737f518ddd8686bbef70600582f364b7265df60a56d0e93"

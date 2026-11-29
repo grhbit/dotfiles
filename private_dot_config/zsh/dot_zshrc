@@ -19,16 +19,6 @@ setopt HIST_REDUCE_BLANKS
 setopt HIST_VERIFY
 setopt INC_APPEND_HISTORY_TIME
 
-ZIM_HOME="${XDG_CACHE_HOME}/zim"
-if [[ ! -e "${ZIM_HOME}/zimfw.zsh" ]]; then
-  mkdir -p "${ZIM_HOME}" && wget --https-only -nv -O "${ZIM_HOME}/zimfw.zsh" \
-    'https://github.com/zimfw/zimfw/releases/latest/download/zimfw.zsh'
-fi
-
-if [[ ! -e "${ZIM_HOME}/init.zsh" ]]; then
-  source "${ZIM_HOME}/zimfw.zsh" init -q
-fi
-
 if (( $+commands[mise] )); then
   source <(mise activate zsh)
 fi
@@ -58,6 +48,11 @@ if [[ -n "${HOMEBREW_PREFIX:-}" ]]; then
 fi
 
 export FZF_DEFAULT_OPTS='--bind ctrl-d:page-down,ctrl-u:page-up'
+
+ZIM_HOME="${XDG_CACHE_HOME}/zim"
+if [[ ! "${ZIM_HOME}/init.zsh" -nt "${ZDOTDIR}/.zimrc" ]]; then
+  source "${XDG_DATA_HOME}/zim/zimfw.zsh" init -q
+fi
 
 ZSH_AUTOSUGGEST_MANUAL_REBIND=1
 source "${ZIM_HOME}/init.zsh"
