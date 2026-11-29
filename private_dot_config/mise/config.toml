@@ -7,14 +7,25 @@ python = "latest"
 rust = "latest"
 "aqua:ajeetdsouza/zoxide" = "latest"
 "aqua:astral-sh/uv" = "latest"
+"aqua:neovim/neovim" = "latest"
 "aqua:dandavison/delta" = "latest"
+"aqua:FiloSottile/age" = "latest"
+"aqua:helix-editor/helix" = "latest"
+"aqua:jqlang/jq" = "latest"
+"aqua:junegunn/fzf" = "latest"
+"aqua:microsoft/edit" = "latest"
+"aqua:sigstore/cosign" = "latest"
+"aqua:smallstep/cli" = "latest"
 "aqua:starship/starship" = "latest"
 "aqua:Wilfred/difftastic" = "latest"
+"aqua:zellij-org/zellij" = "latest"
+"aqua:tmux/tmux-builds" = { version = "latest", os = ["linux", "macos"] }
 
 [settings]
+locked = true
+lockfile_platforms = ["macos-arm64", "linux-x64", "windows-x64"]
+lockfile_auto_prune = false
 idiomatic_version_file_enable_tools = ["node", "python"]
-
-always_keep_download = false
 always_keep_install = false
 experimental = true
 disable_backends = ["asdf"]

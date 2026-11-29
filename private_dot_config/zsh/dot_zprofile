@@ -20,6 +20,9 @@ if [[ -o interactive ]]; then
 
   # Node.js
   export NODE_REPL_HISTORY="${XDG_DATA_HOME}/node_repl_history"
+
+  # Step
+  export STEPPATH="${XDG_DATA_HOME}/step"
 fi
 
 source "${ZDOTDIR}/path.zsh"
