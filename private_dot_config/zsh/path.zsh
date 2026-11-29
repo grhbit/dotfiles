@@ -3,10 +3,6 @@ if [[ -x '/usr/libexec/path_helper' ]]; then
   source <(/usr/libexec/path_helper -s)
 fi
 
-typeset -U path
-typeset -U fpath
-typeset -U manpath
-
 # Homebrew
 if [[ -f '/opt/homebrew/bin/brew' ]]; then
   export HOMEBREW_PREFIX='/opt/homebrew';
@@ -17,7 +13,6 @@ if [[ -f '/opt/homebrew/bin/brew' ]]; then
     "${HOMEBREW_PREFIX}/sbin"
     "${path[@]}"
   )
-  fpath=("${HOMEBREW_PREFIX}/share/zsh/site-functions" "${fpath[@]}")
   manpath=("${HOMEBREW_PREFIX}/share/man" "${manpath[@]}")
 fi
 

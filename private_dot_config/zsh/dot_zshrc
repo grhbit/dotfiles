@@ -50,6 +50,10 @@ if (( $+commands[eza] )); then
   alias la="eza --time-style long-iso -lbhHigmuSa"
 fi
 
+if [[ -n "${HOMEBREW_PREFIX:-}" ]]; then
+  fpath=("${HOMEBREW_PREFIX}/share/zsh/site-functions" "${fpath[@]}")
+fi
+
 ZSH_AUTOSUGGEST_MANUAL_REBIND=1
 source "${ZIM_HOME}/init.zsh"
 FZF_DEFAULT_OPTS='--bind ctrl-d:page-down,ctrl-u:page-up'

@@ -1,5 +1,8 @@
 skip_global_compinit=1
 setopt NO_GLOBAL_RCS
+typeset -U PATH path
+typeset -U FPATH fpath
+typeset -U MANPATH manpath
 
 ## XDG Setup
 # XDG Base Directory supports
@@ -22,7 +25,7 @@ case "$OSTYPE" in
     ;;
 esac
 
-export ZDOTDIR="${ZDOTDIR:-${XDG_CONFIG_HOME}/zsh}"
+ZDOTDIR="${ZDOTDIR:-${XDG_CONFIG_HOME}/zsh}"
 
 export RUSTUP_HOME="${XDG_DATA_HOME}/rustup"
 export CARGO_HOME="${XDG_DATA_HOME}/cargo"
