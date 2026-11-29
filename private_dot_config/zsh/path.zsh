@@ -31,5 +31,3 @@ path=(
 if [ -f "${ZDOTDIR}/path.local.zsh" ]; then
   source "${ZDOTDIR}/path.local.zsh"
 fi
-
-export PATH
