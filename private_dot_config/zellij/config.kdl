@@ -1,0 +1,14 @@
+// Appearance
+theme "gruvbox-dark"
+default_layout "compact"
+show_startup_tips false
+
+// Key bindings
+keybinds preset="unlock-first" {}
+
+// Scrollback
+scroll_buffer_size 100000
+
+// Web
+web_server false
+web_sharing "disabled"
