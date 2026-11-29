@@ -44,10 +44,6 @@ if (( $+commands[mise] )); then
   source <(mise activate zsh)
 fi
 
-if (( $+commands[vivid] )); then
-  export LS_COLORS="$(vivid generate rose-pine)"
-fi
-
 if (( $+commands[eza] )); then
   alias ls="eza --time-style long-iso"
   alias ll="eza --time-style long-iso -l"

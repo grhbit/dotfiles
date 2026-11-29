@@ -14,6 +14,16 @@ zmodule zoxide-init --use mkdir --if-command zoxide \
   fi' \
   --source init.zsh
 
+local vivid_theme='rose-pine'
+zmodule vivid-init --use mkdir --if-command vivid \
+  --cmd "if [[ ! {}/${(q)vivid_theme}.zsh -nt \${commands[vivid]} ]]; then
+    (
+      colors=\$(vivid generate ${(q)vivid_theme}) &&
+        print -r -- \"export LS_COLORS=\${(qq)colors}\" > {}/${(q)vivid_theme}.zsh
+    )
+  fi" \
+  --source "${vivid_theme}.zsh"
+
 if (( ${+commands[atuin]} )); then
   zmodule atuin-init --use mkdir --if-command atuin \
     --cmd 'if [[ ! {}/init.zsh -nt ${commands[atuin]} ]]; then
