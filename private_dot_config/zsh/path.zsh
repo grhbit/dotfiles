@@ -28,6 +28,6 @@ path=(
   "${path[@]}"
 )
 
-if [ -f "${ZDOTDIR}/path.local.zsh" ]; then
+if [[ -f "${ZDOTDIR}/path.local.zsh" ]]; then
   source "${ZDOTDIR}/path.local.zsh"
 fi

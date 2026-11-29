@@ -68,6 +68,6 @@ alias gst='git status'
 alias -g ...='../..'
 alias -g ....='../../..'
 
-if [ -f "${ZDOTDIR}/.zshrc.local" ]; then
+if [[ -f "${ZDOTDIR}/.zshrc.local" ]]; then
   source "${ZDOTDIR}/.zshrc.local"
 fi
