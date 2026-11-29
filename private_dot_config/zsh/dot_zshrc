@@ -19,6 +19,10 @@ setopt HIST_REDUCE_BLANKS
 setopt HIST_VERIFY
 setopt INC_APPEND_HISTORY_TIME
 
+if [[ -n "${TTY:-}" ]]; then
+  export GPG_TTY="${TTY}"
+fi
+
 if (( $+commands[mise] )); then
   source <(mise activate zsh)
 fi
