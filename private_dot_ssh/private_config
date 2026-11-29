@@ -1,2 +1,2 @@
-Include config.d/*.conf
 Include config.local
+Include config.d/*.conf
