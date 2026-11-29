@@ -1,13 +1,4 @@
 # vim: ft=zsh
-if (( $+commands[nvim] )); then
-  export EDITOR='nvim'
-elif (( $+commands[vim] )); then
-  export EDITOR='vim'
-else
-  export EDITOR='nano'
-fi
-export VISUAL="${VISUAL:-$EDITOR}"
-
 setopt COMBINING_CHARS
 setopt INTERACTIVE_COMMENTS
 bindkey -e
@@ -40,6 +31,20 @@ fi
 
 if (( $+commands[mise] )); then
   source <(mise activate zsh)
+fi
+
+if (( $+commands[hx] )); then
+  export EDITOR='hx'
+elif (( $+commands[edit] )); then
+  export EDITOR='edit'
+elif (( $+commands[nano] )); then
+  export EDITOR='nano'
+fi
+
+if (( $+commands[zed] )); then
+  export VISUAL='zed --wait'
+elif [[ -z "${VISUAL:-}" && -n "${EDITOR:-}" ]]; then
+  export VISUAL="${EDITOR}"
 fi
 
 if (( $+commands[eza] )); then
