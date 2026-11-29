@@ -25,7 +25,7 @@ format = """\
 
   $character\
   """
-scan_timeout = 10
+scan_timeout = 30
 
 [cmd_duration]
 disabled = false
@@ -35,16 +35,9 @@ show_milliseconds = true
 [directory]
 disabled = false
 truncation_length = 5
-truncate_to_repo = true
 
 [docker_context]
 disabled = false
-detect_files = [
-  "docker-compose.yml",
-  "docker-compose.yaml",
-  "compose.yaml",
-  "Dockerfile",
-]
 
 [git_branch]
 disabled = false
@@ -68,9 +61,19 @@ disabled = false
 disabled = false
 format = "[$symbol$cluster (\\($namespace\\))]($style) "
 
+[[kubernetes.contexts]]
+context_pattern = '(.*[^[:alnum:]])?(?i-u:prod|production)([^[:alpha:]].*)?'
+style = "bold red"
+
+[[kubernetes.contexts]]
+context_pattern = '(.*[^[:alnum:]])?(?i-u:dev|development)([^[:alpha:]].*)?'
+style = "bold green"
+
 [nodejs]
 disabled = false
+detect_extensions = []
 detect_files = ["package.json"]
+detect_folders = []
 
 [rust]
 disabled = false
