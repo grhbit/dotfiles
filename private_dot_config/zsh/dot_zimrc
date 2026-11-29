@@ -37,6 +37,6 @@ fi
 
 zmodule zsh-users/zsh-completions --use degit --fpath src
 zmodule completion --use degit
-zmodule zsh-users/zsh-autosuggestions --use degit
-zmodule zsh-users/zsh-history-substring-search --use degit
 zmodule zsh-users/zsh-syntax-highlighting --use degit
+zmodule zsh-users/zsh-history-substring-search --use degit
+zmodule zsh-users/zsh-autosuggestions --use degit
