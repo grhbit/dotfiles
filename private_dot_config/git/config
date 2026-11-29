@@ -1,8 +1,9 @@
 [core]
     precomposeunicode = true
     quotepath = false
-    ignorecase = false
     pager = delta
+    protectHFS = true
+    protectNTFS = true
 
 [gpg]
     format = ssh
@@ -13,11 +14,19 @@
 [interactive]
     diffFilter = delta --color-only
 
+[column]
+    ui = auto
+
 [log]
     date = iso-strict
 
+[branch]
+    sort = -committerdate
+
 [push]
     default = simple
+    autoSetupRemote = true
+    followTags = false
 
 [pull]
     ff = only
@@ -30,16 +39,20 @@
     algorithm = histogram
 
 [fetch]
-    fsckobjects = true
+    prune = true
+    pruneTags = false
+    writeCommitGraph = true
 
 [transfer]
     fsckobjects = true
-
-[receive]
-    fsckobjects = true
+    credentialsInUrl = die
 
 [merge]
     conflictstyle = zdiff3
+
+[rerere]
+    enabled = true
+    autoUpdate = false
 
 [filter "lfs"]
     required = true

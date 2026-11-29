@@ -1,5 +1,14 @@
 # vim: ft=gitconfig
 [user]
-    email = {{ .git.user.email }}
-    name = {{ .git.user.name }}
-    signingkey = {{ .git.user.signingkey }}
+    email = {{ .git.user.email | quote }}
+    name = {{ .git.user.name | quote }}
+    useConfigOnly = true
+{{- with get .git.user "signingkey" }}
+    signingkey = {{ . | quote }}
+
+[commit]
+    gpgSign = true
+
+[tag]
+    gpgSign = true
+{{- end }}
