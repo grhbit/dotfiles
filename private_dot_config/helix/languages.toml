@@ -1,4 +1,2 @@
-[[language]]
-name = "rust"
-config.rust-analyzer.check.command = "clippy"
-config.rust-analyzer.rustfmt.extraArgs = ["+nightly"]
+[language-server.rust-analyzer.config]
+check.command = "clippy"

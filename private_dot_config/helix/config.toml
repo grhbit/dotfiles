@@ -4,6 +4,12 @@ theme = "rose_pine"
 line-number = "relative"
 cursorline = true
 bufferline = "multiple"
+color-modes = true
+popup-border = "all"
+end-of-line-diagnostics = "hint"
+
+[editor.inline-diagnostics]
+cursor-line = "warning"
 
 [editor.lsp]
 display-inlay-hints = true
@@ -14,11 +20,11 @@ normal = "block"
 select = "underline"
 
 [editor.whitespace.render]
-tab = "all"
 space = "all"
+tab = "all"
 nbsp = "all"
+nnbsp = "all"
 newline = "none"
-tabpad = "all"
 
 [editor.indent-guides]
 render = true
