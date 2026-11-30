@@ -39,5 +39,4 @@ gpg --import public.pgp
 # TODO
 - Setup age ~~gpg~~
 - Separate between headless and desktop environment.
-- Support XDG Base Directory of JetBrains products and Gradle.
 - Support my windows computer.
