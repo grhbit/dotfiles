@@ -2,39 +2,54 @@
 
 zmodule starship-init --use mkdir --if-command starship \
   --cmd 'if [[ ! {}/init.zsh -nt ${commands[starship]} ]]; then
-    starship init --print-full-init zsh > {}/init.zsh
-    zcompile -UR {}/init.zsh
+    {
+      starship init --print-full-init zsh > {}/init.zsh.tmp.$$ &&
+        mv -f {}/init.zsh.tmp.$$ {}/init.zsh
+    } always {
+      rm -f {}/init.zsh.tmp.$$
+    }
   fi' \
   --source init.zsh
 
 zmodule zoxide-init --use mkdir --if-command zoxide \
   --cmd 'if [[ ! {}/init.zsh -nt ${commands[zoxide]} ]]; then
-    zoxide init zsh > {}/init.zsh
-    zcompile -UR {}/init.zsh
+    {
+      zoxide init zsh > {}/init.zsh.tmp.$$ &&
+        mv -f {}/init.zsh.tmp.$$ {}/init.zsh
+    } always {
+      rm -f {}/init.zsh.tmp.$$
+    }
   fi' \
   --source init.zsh
 
 local vivid_theme='rose-pine'
 zmodule vivid-init --use mkdir --if-command vivid \
-  --cmd "if [[ ! {}/${(q)vivid_theme}.zsh -nt \${commands[vivid]} ]]; then
-    (
-      colors=\$(vivid generate ${(q)vivid_theme}) &&
-        print -r -- \"export LS_COLORS=\${(qq)colors}\" > {}/${(q)vivid_theme}.zsh
-    )
-  fi" \
+  --cmd '() {
+    local theme=$1 colors
+    if [[ ! {}/${theme}.zsh -nt ${commands[vivid]} ]]; then
+      {
+        colors=$(vivid generate "$theme") &&
+          print -r -- "export LS_COLORS=${(qq)colors}" > {}/${theme}.zsh.tmp.$$ &&
+          mv -f {}/${theme}.zsh.tmp.$$ {}/${theme}.zsh
+      } always {
+        rm -f {}/${theme}.zsh.tmp.$$
+      }
+    fi
+  } '"${(q)vivid_theme}" \
   --source "${vivid_theme}.zsh"
 
-if (( ${+commands[atuin]} )); then
-  zmodule atuin-init --use mkdir --if-command atuin \
-    --cmd 'if [[ ! {}/init.zsh -nt ${commands[atuin]} ]]; then
-      atuin init --disable-up-arrow zsh > {}/init.zsh
-      zcompile -UR {}/init.zsh
-    fi' \
-    --source init.zsh
-else
-  zmodule zdharma-continuum/history-search-multi-word --use degit
-fi
+zmodule atuin-init --use mkdir --if-command atuin \
+  --cmd 'if [[ ! {}/init.zsh -nt ${commands[atuin]} ]]; then
+      {
+        atuin init --disable-up-arrow zsh > {}/init.zsh.tmp.$$ &&
+          mv -f {}/init.zsh.tmp.$$ {}/init.zsh
+      } always {
+        rm -f {}/init.zsh.tmp.$$
+      }
+  fi' \
+  --source init.zsh
 
+zmodule zdharma-continuum/history-search-multi-word --use degit --if '(( ! ${+commands[atuin]} ))'
 zmodule zsh-users/zsh-completions --use degit --fpath src
 zmodule completion --use degit
 zmodule zsh-users/zsh-syntax-highlighting --use degit
