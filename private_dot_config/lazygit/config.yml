@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jesseduffield/lazygit/master/schema/config.json
+gui:
+  nerdFontsVersion: "3"
+  showNumstatInFilesView: true
+  showCommandLog: true
+  showRandomTip: false
+  skipDiscardChangeWarning: false
+  skipAmendWarning: false
+  skipNoStagedFilesWarning: false
+  shrinkSidePanelsToContent: true
+  expandFocusedSidePanel: true
+  useHunkModeInDiffView: true
+  filterMode: fuzzy
+  sidePanelWidth: 0.25
+  sidePanels:
+    - [status]
+    - [files, worktrees]
+    - [branches]
+    - [commits, reflog]
+    - [stash]
+git:
+  disableForcePushing: true
+  autoFetch: false
+  autoForwardBranches: none
+  autoStageResolvedConflicts: false
+  fetchAll: false
+  skipHookPrefix: ""
+notARepository: quit
+disableStartupPopups: true
+keybinding:
+  universal:
+    pushFiles: <disabled>
+    pullFiles: <disabled>
+    remove: <disabled>
+    redo: <disabled>
+    undo: <disabled>
+  branches:
+    pushTag: <disabled>
+    fetchRemote: <disabled>
+    fastForward: <disabled>
+  files:
+    fetch: <disabled>
+    commitChangesWithoutHook: <disabled>
+  stash:
+    popStash: <disabled>
+  status:
+    checkForUpdate: <disabled>
+update:
+  method: never
