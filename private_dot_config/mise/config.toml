@@ -16,9 +16,9 @@ rust = "latest"
 "aqua:sigstore/cosign" = "latest"
 "aqua:smallstep/cli" = "latest"
 "aqua:starship/starship" = "latest"
+"aqua:tmux/tmux-builds" = { version = "latest", os = ["linux", "macos"] }
 "aqua:Wilfred/difftastic" = "latest"
 "aqua:zellij-org/zellij" = "latest"
-"aqua:tmux/tmux-builds" = { version = "latest", os = ["linux", "macos"] }
 
 [settings]
 locked = true
