@@ -57,7 +57,19 @@ zmodule Aloxaf/fzf-tab --use degit \
   --source fzf-tab.plugin.zsh \
   --cmd "zstyle ':completion:*:descriptions' format '[%d]'"
 
-local -a carapace_cmds=(kubectl zellij sops)
+local -a carapace_cmds=(
+  chezmoi
+  cosign
+  eza
+  fd
+  k6
+  kubectl
+  podman
+  rg
+  sops
+  xh
+  zellij
+)
 zmodule carapace-init --use mkdir --if-command carapace \
   --cmd '() {
     local c saved
