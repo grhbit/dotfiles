@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=https://carapace.sh/schemas/command.json
+name: sops
+description: Secrets OPerationS
+parsing: disabled
+completion:
+  positional:
+    - ["$(sops --generate-bash-completion 2>/dev/null)"]
+  positionalany: ["$files"]

@@ -52,6 +52,47 @@ zmodule atuin-init --use mkdir --if-command atuin \
 zmodule zdharma-continuum/history-search-multi-word --use degit --if '(( ! ${+commands[atuin]} ))'
 zmodule zsh-users/zsh-completions --use degit --fpath src
 zmodule completion --use degit
+
+zmodule Aloxaf/fzf-tab --use degit \
+  --source fzf-tab.plugin.zsh \
+  --cmd "zstyle ':completion:*:descriptions' format '[%d]'"
+
+local -a carapace_cmds=(kubectl zellij sops)
+zmodule carapace-init --use mkdir --if-command carapace \
+  --cmd '() {
+    local c saved
+    local -a state=("carapace=${commands[carapace]}")
+    for c; do state+=("$c=${commands[$c]-}"); done
+    local sig=${(F)state}
+    [[ -r {}/sig ]] && read -rd "" saved < {}/sig
+    if [[ ! -e {}/init.zsh || $saved != "$sig" ]]; then
+      {
+        for c; do
+          if (( ${+commands[$c]} )); then
+            carapace $c zsh
+          fi
+        done > {}/init.zsh.tmp.$$ &&
+          mv -f {}/init.zsh.tmp.$$ {}/init.zsh &&
+          print -rn -- "$sig" > {}/sig
+      } always {
+        rm -f {}/init.zsh.tmp.$$
+      }
+    fi
+  } '"${(j: :)${(@q)carapace_cmds}}" \
+  --source init.zsh
+
+zmodule navi-init --use mkdir --if-command navi \
+  --cmd 'if [[ ! {}/init.zsh -nt ${commands[navi]} ]]; then
+    {
+      navi widget zsh > {}/init.zsh.tmp.$$ &&
+        mv -f {}/init.zsh.tmp.$$ {}/init.zsh
+    } always {
+      rm -f {}/init.zsh.tmp.$$
+    }
+  fi' \
+  --source init.zsh \
+  --cmd "bindkey '^g' send-break; bindkey '^o' _navi_widget"
+
 zmodule zsh-users/zsh-syntax-highlighting --use degit
 zmodule zsh-users/zsh-history-substring-search --use degit
 zmodule zsh-users/zsh-autosuggestions --use degit
