@@ -1,0 +1,21 @@
+cheats:
+  paths:
+    - ~/.config/navi/cheats
+    - ~/.config/navi/cheats.local
+
+finder:
+  command: fzf
+
+shell:
+  command: zsh
+
+client:
+  tealdeer: true
+
+style:
+  tag:
+    color: grey
+  comment:
+    color: grey
+  snippet:
+    color: white

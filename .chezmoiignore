@@ -2,6 +2,7 @@ README.md
 .config/mise/*.local.toml
 .config/mise/*.local.lock
 .config/mise/locks/*.local/
+.config/navi/cheats.local/
 
 {{ if eq .chezmoi.os "windows" }}
 .zshenv
