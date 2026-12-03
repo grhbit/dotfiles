@@ -1,4 +1,5 @@
 README.md
+bin/
 .config/mise/*.local.toml
 .config/mise/*.local.lock
 .config/mise/locks/*.local/
