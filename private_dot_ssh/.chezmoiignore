@@ -2,3 +2,4 @@
 !config
 !authorized_keys
 !config.d/
+!known_hosts.d/
