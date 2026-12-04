@@ -63,7 +63,7 @@ format = "[$symbol$cluster (\\($namespace\\))]($style) "
 
 [[kubernetes.contexts]]
 context_pattern = '(.*[^[:alnum:]])?(?i-u:prod|production)([^[:alpha:]].*)?'
-style = "bold red"
+style = "bold bg:red fg:white"
 
 [[kubernetes.contexts]]
 context_pattern = '(.*[^[:alnum:]])?(?i-u:dev|development)([^[:alpha:]].*)?'
