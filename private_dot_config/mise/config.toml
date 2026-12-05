@@ -36,6 +36,3 @@ idiomatic_version_file_enable_tools = []
 always_keep_install = false
 experimental = true
 disable_backends = ["asdf"]
-
-[settings.pipx]
-uvx = true
