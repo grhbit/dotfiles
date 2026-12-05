@@ -46,6 +46,10 @@ fi
 
 export FZF_DEFAULT_OPTS='--bind ctrl-d:page-down,ctrl-u:page-up'
 
+if [[ -f "${ZDOTDIR:?}/pre.local.zsh" ]]; then
+  source "${ZDOTDIR}/pre.local.zsh"
+fi
+
 ZIM_HOME="${XDG_CACHE_HOME}/zim"
 if [[ ! "${ZIM_HOME}/init.zsh" -nt "${ZDOTDIR}/.zimrc" ]]; then
   source "${XDG_DATA_HOME}/zim/zimfw.zsh" init -q
@@ -54,6 +58,6 @@ fi
 ZSH_AUTOSUGGEST_MANUAL_REBIND=1
 source "${ZIM_HOME}/init.zsh"
 
-if [[ -f "${ZDOTDIR}/.zshrc.local" ]]; then
-  source "${ZDOTDIR}/.zshrc.local"
+if [[ -f "${ZDOTDIR:?}/post.local.zsh" ]]; then
+  source "${ZDOTDIR}/post.local.zsh"
 fi
