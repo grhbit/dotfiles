@@ -2,18 +2,15 @@
 min_version = "2026.11.15"
 
 [tools]
-deno = "latest"
-go = "latest"
-node = "lts"
-python = "latest"
-rust = "latest"
 "aqua:ajeetdsouza/zoxide" = "latest"
 "aqua:astral-sh/uv" = "latest"
 "aqua:atuinsh/atuin" = "latest"
 "aqua:BurntSushi/ripgrep" = "latest"
 "aqua:carapace-sh/carapace-bin" = "latest"
 "aqua:dandavison/delta" = "latest"
+"aqua:denisidoro/navi" = { version = "latest", os = ["linux"] }
 "aqua:ducaale/xh" = "latest"
+"aqua:eza-community/eza" = { version = "latest", os = ["linux"] }
 "aqua:FiloSottile/age" = "latest"
 "aqua:helix-editor/helix" = "latest"
 "aqua:jdx/usage" = "latest"
@@ -21,6 +18,7 @@ rust = "latest"
 "aqua:jqlang/jq" = "latest"
 "aqua:junegunn/fzf" = "latest"
 "aqua:microsoft/edit" = "latest"
+"aqua:pnpm/pnpm" = "latest"
 "aqua:sharkdp/bat" = "latest"
 "aqua:sharkdp/fd" = "latest"
 "aqua:sigstore/cosign" = "latest"
@@ -31,8 +29,6 @@ rust = "latest"
 "aqua:twpayne/chezmoi" = "latest"
 "aqua:Wilfred/difftastic" = "latest"
 "aqua:zellij-org/zellij" = "latest"
-"cargo:eza" = "latest"
-"cargo:navi" = "latest"
 
 [settings]
 lockfile_platforms = ["macos-arm64", "linux-x64", "windows-x64"]

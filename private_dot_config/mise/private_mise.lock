@@ -185,6 +185,16 @@ checksum_source = "mise-versions"
 url = "https://github.com/dandavison/delta/releases/download/0.23.0/delta-0.23.0-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/805662000"
 
+[[tools."aqua:denisidoro/navi"]]
+version = "2.24.0"
+backend = "aqua:denisidoro/navi"
+specifiers = ["latest"]
+
+[tools."aqua:denisidoro/navi"."platforms.linux-x64"]
+checksum = "sha256:f334047479241f7c8b48d091f4e814dcc798a51a74dfd04ee63cbf67e8c921ba"
+url = "https://github.com/denisidoro/navi/releases/download/v2.24.0/navi-v2.24.0-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/denisidoro/navi/releases/assets/224750154"
+
 [[tools."aqua:ducaale/xh"]]
 version = "0.26.3"
 backend = "aqua:ducaale/xh"
@@ -207,6 +217,17 @@ checksum = "sha256:23d92fd78ff6a93c4e1c4de3a6b614bb8a31999acb441793630bcc37f9cd6
 checksum_source = "mise-versions"
 url = "https://github.com/ducaale/xh/releases/download/v0.26.3/xh-v0.26.3-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/ducaale/xh/releases/assets/661699030"
+
+[[tools."aqua:eza-community/eza"]]
+version = "0.23.5"
+backend = "aqua:eza-community/eza"
+specifiers = ["latest"]
+
+[tools."aqua:eza-community/eza"."platforms.linux-x64"]
+checksum = "sha256:35c70c5c43c29108075e58b893234c67ef585f0b53a7eaf8e9e7d4eec9f339b4"
+checksum_source = "mise-versions"
+url = "https://github.com/eza-community/eza/releases/download/v0.23.5/eza_x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/eza-community/eza/releases/assets/471228887"
 
 [[tools."aqua:helix-editor/helix"]]
 version = "25.07.1"
@@ -343,6 +364,29 @@ checksum = "sha256:97b8f2c667faea8f211af5f9c879602949164911d74d16f540bbe31ad46c1
 checksum_source = "mise-versions"
 url = "https://github.com/microsoft/edit/releases/download/v2.0.0/edit-2.0.0-x86_64-windows.zip"
 url_api = "https://api.github.com/repos/microsoft/edit/releases/assets/407512630"
+
+[[tools."aqua:pnpm/pnpm"]]
+version = "12.26.0"
+backend = "aqua:pnpm/pnpm"
+specifiers = ["latest"]
+
+[tools."aqua:pnpm/pnpm"."platforms.linux-x64"]
+checksum = "sha256:1b27412c9d86763b5722a6e563c34f894e9ddcfa8f613d8778a476633b4e4402"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/819897768"
+provenance = "github-attestations"
+
+[tools."aqua:pnpm/pnpm"."platforms.macos-arm64"]
+checksum = "sha256:3b71a8a0cf3f1bdb8d65c2d06bf54575201ee4a62b7ec568e874af5c31022760"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/819897787"
+provenance = "github-attestations"
+
+[tools."aqua:pnpm/pnpm"."platforms.windows-x64"]
+checksum = "sha256:a69c7aad32dd39eef8f1dbb0cc06d81d12e58cd77ba9aae8f2f45ebd8895bd7d"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-win32-x64.zip"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/819897770"
+provenance = "github-attestations"
 
 [[tools."aqua:sharkdp/bat"]]
 version = "0.27.0"
@@ -544,94 +588,3 @@ checksum = "sha256:a2fe1b52ba8cd08d75a3a7ee8b9ecf66d8a8bbaf65ed6096a506f65a69a2c
 checksum_source = "mise-versions"
 url = "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/zellij-org/zellij/releases/assets/786157533"
-
-[[tools."cargo:eza"]]
-version = "0.23.5"
-backend = "cargo:eza"
-specifiers = ["latest"]
-
-[[tools."cargo:navi"]]
-version = "2.24.0"
-backend = "cargo:navi"
-specifiers = ["latest"]
-
-[[tools.deno]]
-version = "2.9.8"
-backend = "core:deno"
-specifiers = ["latest"]
-
-[tools.deno."platforms.linux-x64"]
-checksum = "sha256:a39762429792913fe762ef0b59c9cba41dbd38195984da99221a193b13d97b40"
-url = "https://dl.deno.land/release/v2.9.8/deno-x86_64-unknown-linux-gnu.zip"
-
-[tools.deno."platforms.macos-arm64"]
-checksum = "sha256:5882caa6c9b7ab7adb06f23ec1894ac5bec0b1a5df1195157f75829a0d3cb651"
-url = "https://dl.deno.land/release/v2.9.8/deno-aarch64-apple-darwin.zip"
-
-[tools.deno."platforms.windows-x64"]
-checksum = "sha256:b0f654158ad3edaee34cf6aa8d39695f242d3b122753f6fb965261b9c7986f24"
-url = "https://dl.deno.land/release/v2.9.8/deno-x86_64-pc-windows-msvc.zip"
-
-[[tools.go]]
-version = "1.27.4"
-backend = "core:go"
-specifiers = ["latest"]
-
-[tools.go."platforms.linux-x64"]
-checksum = "sha256:7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840"
-url = "https://dl.google.com/go/go1.27.4.linux-amd64.tar.gz"
-
-[tools.go."platforms.macos-arm64"]
-checksum = "sha256:91a44a2b8a716600ad94a4f143e156116620db8828086a6e3602291be9bd0bb4"
-url = "https://dl.google.com/go/go1.27.4.darwin-arm64.tar.gz"
-
-[tools.go."platforms.windows-x64"]
-checksum = "sha256:178ab98950ac69ab25069307dc6ade79f3816e414cce95b4da166a115cde1e7e"
-url = "https://dl.google.com/go/go1.27.4.windows-amd64.zip"
-
-[[tools.node]]
-version = "26.14.0"
-backend = "core:node"
-specifiers = ["lts"]
-
-[tools.node."platforms.linux-x64"]
-checksum = "sha256:a7fa9204c3f21869de0e3e6658ad8fbd119ade99de373d5791c3b72a7f34341c"
-url = "https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-x64.tar.gz"
-
-[tools.node."platforms.macos-arm64"]
-checksum = "sha256:1c65aaa7d4f1a86e3448f09c536ea45f6e23e2ef472390eee080e9a8deb9a1fe"
-url = "https://nodejs.org/dist/v26.14.0/node-v26.14.0-darwin-arm64.tar.gz"
-
-[tools.node."platforms.windows-x64"]
-checksum = "sha256:3a86e25cddbf8d669289f91130c59ba6b0d4a0f4726a5a1d85f26ea50806920c"
-url = "https://nodejs.org/dist/v26.14.0/node-v26.14.0-win-x64.zip"
-
-[[tools.python]]
-version = "3.15.2"
-backend = "core:python"
-specifiers = ["latest"]
-
-[tools.python."platforms.linux-x64"]
-checksum = "sha256:d94bcba1ca1c63f591fa63109c3eeaacc76ee6796844ac7bdf2ae10715646f05"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.15.2+20261124-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
-
-[tools.python."platforms.windows-x64"]
-checksum = "sha256:547cdbb844edc425b235513fdf0267f64e8e59c8f484527bb7ef92d3aad91dd9"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.15.2+20261124-x86_64-pc-windows-msvc-install_only_stripped.tar.gz"
-
-[[tools.python]]
-version = "3.15.2"
-backend = "core:python"
-specifiers = ["latest"]
-
-[tools.python.options]
-compile = "true"
-
-[tools.python."platforms.macos-arm64"]
-checksum = "sha256:2cc8874f034f7a0deff879530020108ebe6d318f5e8c6689673a866ab5fb7fdc"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.15.2+20261124-aarch64-apple-darwin-install_only_stripped.tar.gz"
-
-[[tools.rust]]
-version = "1.100.1"
-backend = "core:rust"
-specifiers = ["latest"]
