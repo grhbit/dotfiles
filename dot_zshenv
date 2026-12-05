@@ -1,38 +1,8 @@
-skip_global_compinit=1
-setopt NO_GLOBAL_RCS
-typeset -U PATH path
-typeset -U FPATH fpath
-typeset -U MANPATH manpath
+(( ${+ZDOTDIR} )) && return 0
 
-## XDG Setup
-# XDG Base Directory supports
-# https://wiki.archlinux.org/index.php/XDG_Base_Directory
-export XDG_CONFIG_HOME="${XDG_CONFIG_HOME:-${HOME}/.config}"
-export XDG_CACHE_HOME="${XDG_CACHE_HOME:-${HOME}/.cache}"
-export XDG_DATA_HOME="${XDG_DATA_HOME:-${HOME}/.local/share}"
-export XDG_STATE_HOME="${XDG_STATE_HOME:-${HOME}/.local/state}"
-
-export LANGUAGE="${LANGUAGE:-en_US:en}"
-case "$OSTYPE" in
-  darwin*)
-    export LANG="${LANG:-en_US.UTF-8}"
-    export LC_ALL="${LC_ALL:-en_US.UTF-8}"
-    export XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR:-${TMPDIR%/}}"
-    ;;
-  *)
-    export LANG="${LANG:-C.UTF-8}"
-    export LC_ALL="${LC_ALL:-C.UTF-8}"
-    ;;
-esac
-
-ZDOTDIR="${ZDOTDIR:-${XDG_CONFIG_HOME}/zsh}"
-
-export RUSTUP_HOME="${XDG_DATA_HOME}/rustup"
-export CARGO_HOME="${XDG_DATA_HOME}/cargo"
-export GNUPGHOME="${XDG_DATA_HOME}/gnupg"
-export CODEX_HOME="${XDG_DATA_HOME}/codex"
-export GRADLE_USER_HOME="${XDG_DATA_HOME}/gradle"
-
-if [[ $SHLVL -eq 1 && ! -o LOGIN && -s "${ZDOTDIR}/path.zsh" ]]; then
-  source "${ZDOTDIR}/path.zsh"
+if [[ -f "${XDG_CONFIG_HOME:-$HOME/.config}/zsh/.zshenv" ]]; then
+  ZDOTDIR="${XDG_CONFIG_HOME:-$HOME/.config}/zsh"
+  source "${ZDOTDIR}/.zshenv"
+else
+  print -ru2 -- "Warning: ${XDG_CONFIG_HOME:-$HOME/.config}/zsh/.zshenv not found"
 fi
