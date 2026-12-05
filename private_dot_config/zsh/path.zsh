@@ -16,7 +16,7 @@ if [[ -f '/opt/homebrew/bin/brew' ]]; then
   manpath=("${HOMEBREW_PREFIX}/share/man" "${manpath[@]}")
 fi
 
-if [[ -d "${XDG_DATA_HOME}/mise/shims" ]]; then
+if [[ -d "${XDG_DATA_HOME:?}/mise/shims" ]]; then
   path=(
     "${XDG_DATA_HOME}/mise/shims"
     "${path[@]}"
@@ -28,6 +28,6 @@ path=(
   "${path[@]}"
 )
 
-if [[ -f "${ZDOTDIR}/path.local.zsh" ]]; then
+if [[ -f "${ZDOTDIR:?}/path.local.zsh" ]]; then
   source "${ZDOTDIR}/path.local.zsh"
 fi

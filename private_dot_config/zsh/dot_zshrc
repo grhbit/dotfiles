@@ -6,7 +6,7 @@ bindkey -e
 bindkey '^[[A' history-substring-search-up
 bindkey '^[[B' history-substring-search-down
 
-HISTFILE="${XDG_STATE_HOME}/zsh/history"
+HISTFILE="${XDG_STATE_HOME:?}/zsh/history"
 HISTSIZE=100000
 SAVEHIST=100000
 setopt EXTENDED_HISTORY
@@ -50,13 +50,13 @@ if [[ -f "${ZDOTDIR:?}/pre.local.zsh" ]]; then
   source "${ZDOTDIR}/pre.local.zsh"
 fi
 
-ZIM_HOME="${XDG_CACHE_HOME}/zim"
-if [[ ! "${ZIM_HOME}/init.zsh" -nt "${ZDOTDIR}/.zimrc" ]]; then
-  source "${XDG_DATA_HOME}/zim/zimfw.zsh" init -q
+ZIM_HOME="${XDG_CACHE_HOME:?}/zim"
+if [[ ! "${ZIM_HOME}/init.zsh" -nt "${ZDOTDIR:?}/.zimrc" ]]; then
+  source "${XDG_DATA_HOME:?}/zim/zimfw.zsh" init -q
 fi
 
 ZSH_AUTOSUGGEST_MANUAL_REBIND=1
-source "${ZIM_HOME}/init.zsh"
+source "${ZIM_HOME:?}/init.zsh"
 
 if [[ -f "${ZDOTDIR:?}/post.local.zsh" ]]; then
   source "${ZDOTDIR}/post.local.zsh"

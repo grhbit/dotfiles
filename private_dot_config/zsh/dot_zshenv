@@ -25,14 +25,12 @@ case "$OSTYPE" in
     ;;
 esac
 
-ZDOTDIR="${ZDOTDIR:-${XDG_CONFIG_HOME}/zsh}"
-
 export RUSTUP_HOME="${XDG_DATA_HOME}/rustup"
 export CARGO_HOME="${XDG_DATA_HOME}/cargo"
 export GNUPGHOME="${XDG_DATA_HOME}/gnupg"
 export CODEX_HOME="${XDG_DATA_HOME}/codex"
 export GRADLE_USER_HOME="${XDG_DATA_HOME}/gradle"
 
-if [[ $SHLVL -eq 1 && ! -o LOGIN && -s "${ZDOTDIR}/path.zsh" ]]; then
+if [[ $SHLVL -eq 1 && ! -o LOGIN && -s "${ZDOTDIR:?}/path.zsh" ]]; then
   source "${ZDOTDIR}/path.zsh"
 fi

@@ -4,8 +4,8 @@ umask 0027
 
 if [[ -o interactive ]]; then
   # aws-cli
-  export AWS_SHARED_CREDENTIALS_FILE="${XDG_STATE_HOME}/aws/credentials"
-  export AWS_CONFIG_FILE="${XDG_CONFIG_HOME}/aws/config"
+  export AWS_SHARED_CREDENTIALS_FILE="${XDG_STATE_HOME:?}/aws/credentials"
+  export AWS_CONFIG_FILE="${XDG_CONFIG_HOME:?}/aws/config"
 
   # dotnet
   export DOTNET_CLI_TELEMETRY_OPTOUT=1
@@ -14,10 +14,10 @@ if [[ -o interactive ]]; then
   export LESSHISTFILE=-
 
   # Node.js
-  export NODE_REPL_HISTORY="${XDG_DATA_HOME}/node_repl_history"
+  export NODE_REPL_HISTORY="${XDG_DATA_HOME:?}/node_repl_history"
 
   # Step
-  export STEPPATH="${XDG_DATA_HOME}/step"
+  export STEPPATH="${XDG_DATA_HOME:?}/step"
 fi
 
-source "${ZDOTDIR}/path.zsh"
+source "${ZDOTDIR:?}/path.zsh"
