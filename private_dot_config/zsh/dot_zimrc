@@ -108,3 +108,5 @@ zmodule navi-init --use mkdir --if-command navi \
 zmodule zsh-users/zsh-syntax-highlighting --use degit
 zmodule zsh-users/zsh-history-substring-search --use degit
 zmodule zsh-users/zsh-autosuggestions --use degit
+
+zmodule "${ZDOTDIR:?}/modules/aliases"

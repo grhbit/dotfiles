@@ -40,12 +40,6 @@ elif [[ -z "${VISUAL:-}" && -n "${EDITOR:-}" ]]; then
   export VISUAL="${EDITOR}"
 fi
 
-if (( $+commands[eza] )); then
-  alias ls="eza --time-style long-iso"
-  alias ll="eza --time-style long-iso -l"
-  alias la="eza --time-style long-iso -lbhHigmuSa"
-fi
-
 if [[ -n "${HOMEBREW_PREFIX:-}" ]]; then
   fpath=("${HOMEBREW_PREFIX}/share/zsh/site-functions" "${fpath[@]}")
 fi
@@ -59,12 +53,6 @@ fi
 
 ZSH_AUTOSUGGEST_MANUAL_REBIND=1
 source "${ZIM_HOME}/init.zsh"
-
-alias reload="exec \"${SHELL}\""
-alias gc='git commit --verbose'
-alias gst='git status'
-alias -g ...='../..'
-alias -g ....='../../..'
 
 if [[ -f "${ZDOTDIR}/.zshrc.local" ]]; then
   source "${ZDOTDIR}/.zshrc.local"
