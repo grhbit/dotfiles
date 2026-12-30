@@ -28,6 +28,8 @@ esac
 export RUSTUP_HOME="${XDG_DATA_HOME}/rustup"
 export CARGO_HOME="${XDG_DATA_HOME}/cargo"
 export GNUPGHOME="${XDG_DATA_HOME}/gnupg"
+export SEQUOIA_CERT_STORE="${XDG_DATA_HOME}/pgp.cert.d"
+export SEQUOIA_KEY_STORE="${XDG_DATA_HOME}/sequoia/keystore"
 export CODEX_HOME="${XDG_DATA_HOME}/codex"
 export GRADLE_USER_HOME="${XDG_DATA_HOME}/gradle"
 
