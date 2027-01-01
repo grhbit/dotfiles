@@ -117,26 +117,26 @@ url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/898258082"
 provenance = "github-attestations"
 
 [[tools."aqua:atuinsh/atuin"]]
-version = "18.29.0"
+version = "18.30.1"
 backend = "aqua:atuinsh/atuin"
 specifiers = ["latest"]
 
 [tools."aqua:atuinsh/atuin"."platforms.linux-x64"]
-checksum = "sha256:5cfb3fdd75cbc5ca17c3d709381d67fc2dcc83f34234c957264dad0a15d3cca6"
-url = "https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/899259889"
+checksum = "sha256:b6b56072e619bac890e3b133d971e9bd0093f6ad393251ffe0d403bc12d01b94"
+url = "https://github.com/atuinsh/atuin/releases/download/v18.30.1/atuin-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/976367640"
 provenance = "github-attestations"
 
 [tools."aqua:atuinsh/atuin"."platforms.macos-arm64"]
-checksum = "sha256:229223e86a7fa265c168e644a17452a63c56aaad5bed6682ed47e43aaa595ffd"
-url = "https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/899259477"
+checksum = "sha256:b551aa79827cde6935feebc3b55d57a9b71dabd472f128685d8065899f7a5088"
+url = "https://github.com/atuinsh/atuin/releases/download/v18.30.1/atuin-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/976366393"
 provenance = "github-attestations"
 
 [tools."aqua:atuinsh/atuin"."platforms.windows-x64"]
-checksum = "sha256:6a3e95c13e06f3c9e9fbffe5c8c1c505af202943b88dbcc7be4e1d97f661b343"
-url = "https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/899259861"
+checksum = "sha256:a6726ef0737d9275f02ff1f210f0f0a8a95d2a9609e16aaf98a47bc899a1783e"
+url = "https://github.com/atuinsh/atuin/releases/download/v18.30.1/atuin-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/976367563"
 provenance = "github-attestations"
 
 [[tools."aqua:carapace-sh/carapace-bin"]]
@@ -162,26 +162,26 @@ url = "https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/cara
 url_api = "https://api.github.com/repos/carapace-sh/carapace-bin/releases/assets/841885149"
 
 [[tools."aqua:dandavison/delta"]]
-version = "0.25.0"
+version = "0.26.3"
 backend = "aqua:dandavison/delta"
 specifiers = ["latest"]
 
 [tools."aqua:dandavison/delta"."platforms.linux-x64"]
-checksum = "sha256:a2d476b8091d655b8d4b5097935a01849938d16864548ac2cfd4191ebe240752"
+checksum = "sha256:ed6731aac082ff1007f884aba210a71a846bd2b94e31ddba6d2f7ead9008b916"
 checksum_source = "mise-versions"
-url = "https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/901655507"
+url = "https://github.com/dandavison/delta/releases/download/0.26.3/delta-0.26.3-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/969947457"
 
 [tools."aqua:dandavison/delta"."platforms.macos-arm64"]
-checksum = "sha256:a18a04a2f09b20851e56b51c7ef85aafe47a241fdd223b9e1936f3ba3f17d35d"
-url = "https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/901662897"
+checksum = "sha256:1b054def8f4fd734720751810576e6f283e8160d352ba12a620ced87c608eecd"
+url = "https://github.com/dandavison/delta/releases/download/0.26.3/delta-0.26.3-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/969947955"
 
 [tools."aqua:dandavison/delta"."platforms.windows-x64"]
-checksum = "sha256:5f5a533507d1e201eff1653a08201a7abd2b04d7467cbf28531bca7520457dac"
+checksum = "sha256:84f9f47b4cb8d2bb91f15969af45b76dcf2dfc66645b00beadb1b85dfa572f18"
 checksum_source = "mise-versions"
-url = "https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/901668248"
+url = "https://github.com/dandavison/delta/releases/download/0.26.3/delta-0.26.3-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/969947060"
 
 [[tools."aqua:denisidoro/navi"]]
 version = "2.24.0"
@@ -194,27 +194,26 @@ url = "https://github.com/denisidoro/navi/releases/download/v2.24.0/navi-v2.24.0
 url_api = "https://api.github.com/repos/denisidoro/navi/releases/assets/224750154"
 
 [[tools."aqua:ducaale/xh"]]
-version = "0.26.3"
+version = "0.26.4"
 backend = "aqua:ducaale/xh"
 specifiers = ["latest"]
 
 [tools."aqua:ducaale/xh"."platforms.linux-x64"]
-checksum = "sha256:cbbf53bd76007d57d95e4bed8ba7fb3b7fcec22af4bdfc1ff119cd5de351e74f"
+checksum = "sha256:9c5a7e80b07585c74a4447f6729946c14cabcc23acdcf7106ca305e812b56bc9"
 checksum_source = "mise-versions"
-url = "https://github.com/ducaale/xh/releases/download/v0.26.3/xh-v0.26.3-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/ducaale/xh/releases/assets/661697813"
+url = "https://github.com/ducaale/xh/releases/download/v0.26.4/xh-v0.26.4-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/ducaale/xh/releases/assets/978870920"
 
 [tools."aqua:ducaale/xh"."platforms.macos-arm64"]
-checksum = "sha256:50d61bd755942752b054297a1612ec191654f137f8939673cda83c686cb5b0f2"
-checksum_source = "mise-versions"
-url = "https://github.com/ducaale/xh/releases/download/v0.26.3/xh-v0.26.3-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/ducaale/xh/releases/assets/661699462"
+checksum = "sha256:1547ec794126a1a81f17eeb3210026a4f01c31c1605cd180b0c6964568869d68"
+url = "https://github.com/ducaale/xh/releases/download/v0.26.4/xh-v0.26.4-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/ducaale/xh/releases/assets/978874858"
 
 [tools."aqua:ducaale/xh"."platforms.windows-x64"]
-checksum = "sha256:23d92fd78ff6a93c4e1c4de3a6b614bb8a31999acb441793630bcc37f9cd6c45"
+checksum = "sha256:9b2e46097c61f364b25049642638009f9fc7bde6e1bab7e48bf42cfbd57fe6cf"
 checksum_source = "mise-versions"
-url = "https://github.com/ducaale/xh/releases/download/v0.26.3/xh-v0.26.3-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/ducaale/xh/releases/assets/661699030"
+url = "https://github.com/ducaale/xh/releases/download/v0.26.4/xh-v0.26.4-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/ducaale/xh/releases/assets/978880447"
 
 [[tools."aqua:eza-community/eza"]]
 version = "0.23.5"
@@ -251,26 +250,26 @@ url = "https://github.com/helix-editor/helix/releases/download/25.07.1/helix-25.
 url_api = "https://api.github.com/repos/helix-editor/helix/releases/assets/274144377"
 
 [[tools."aqua:jdx/usage"]]
-version = "7.8.0"
+version = "8.0.0"
 backend = "aqua:jdx/usage"
 specifiers = ["latest"]
 
 [tools."aqua:jdx/usage"."platforms.linux-x64"]
-checksum = "sha256:97b075ec81689095b98e5235d4514bba7537df8bcb0977fbe1a9c3aa42877b51"
+checksum = "sha256:00c39b500b231f646ffd02948bed01c1e30f920127c57af08690c3fa92bc034c"
 checksum_source = "mise-versions"
-url = "https://github.com/jdx/usage/releases/download/v7.8.0/usage-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/jdx/usage/releases/assets/953333594"
+url = "https://github.com/jdx/usage/releases/download/v8.0.0/usage-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/jdx/usage/releases/assets/968058737"
 
 [tools."aqua:jdx/usage"."platforms.macos-arm64"]
-checksum = "sha256:a466b6ee8c69b23f15b1dfba0dbe83259cd47ef1d99671d2fcf45036a6d895f6"
-url = "https://github.com/jdx/usage/releases/download/v7.8.0/usage-universal-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/jdx/usage/releases/assets/953345194"
+checksum = "sha256:a6161974b3ce4a0d105434237b2ccb1c814fda12ed05df0b31dca43ef7452ae1"
+url = "https://github.com/jdx/usage/releases/download/v8.0.0/usage-universal-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/jdx/usage/releases/assets/968063355"
 
 [tools."aqua:jdx/usage"."platforms.windows-x64"]
-checksum = "sha256:b3b9eeae4f081f4ea3e64d1caecdaabf232db78f7eda259561088615e5255818"
+checksum = "sha256:1df2dd0155d21c4e60a6dc2f7bc2ea7148961667519d8a567cbfe49cd645f8c5"
 checksum_source = "mise-versions"
-url = "https://github.com/jdx/usage/releases/download/v7.8.0/usage-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/jdx/usage/releases/assets/953336865"
+url = "https://github.com/jdx/usage/releases/download/v8.0.0/usage-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/jdx/usage/releases/assets/968062973"
 
 [[tools."aqua:jesseduffield/lazygit"]]
 version = "0.69.0"
@@ -539,26 +538,26 @@ url = "https://github.com/tmux/tmux-builds/releases/download/v3.8/tmux-3.8-macos
 url_api = "https://api.github.com/repos/tmux/tmux-builds/releases/assets/721688988"
 
 [[tools."aqua:twpayne/chezmoi"]]
-version = "2.75.0"
+version = "2.75.1"
 backend = "aqua:twpayne/chezmoi"
 specifiers = ["latest"]
 
 [tools."aqua:twpayne/chezmoi"."platforms.linux-x64"]
-checksum = "sha256:b98d9f3b398399417924a8f999b36a3bad6f970d0758897f7299abf437e18f84"
-url = "https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux-glibc_amd64.tar.gz"
-url_api = "https://api.github.com/repos/twpayne/chezmoi/releases/assets/852919254"
+checksum = "sha256:f7bd1fc238c8d5d21f7f1e9de4b9c81408f45f4b7856e001fa5185b19cf5ef26"
+url = "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux-glibc_amd64.tar.gz"
+url_api = "https://api.github.com/repos/twpayne/chezmoi/releases/assets/967816972"
 provenance = "cosign"
 
 [tools."aqua:twpayne/chezmoi"."platforms.macos-arm64"]
-checksum = "sha256:685845cb4018e9c99c6ab3aa8d14bef095f2d3eef74daf18bf88001bd69de013"
-url = "https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/twpayne/chezmoi/releases/assets/852919069"
+checksum = "sha256:11f3ba2fadba9165a75e864e6410d503df5416a1a499fd18223e7c6d19613b0e"
+url = "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/twpayne/chezmoi/releases/assets/967816226"
 provenance = "cosign"
 
 [tools."aqua:twpayne/chezmoi"."platforms.windows-x64"]
-checksum = "sha256:ff4a64907b5070cc1015e1cd6f038e2b1241a44de9077ec6bf9524504e310870"
-url = "https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_windows_amd64.zip"
-url_api = "https://api.github.com/repos/twpayne/chezmoi/releases/assets/852919159"
+checksum = "sha256:e13386541e50c863de813816fc94504fecbe3e086bb1fd8c2c6ede2b517bd243"
+url = "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_windows_amd64.zip"
+url_api = "https://api.github.com/repos/twpayne/chezmoi/releases/assets/967813430"
 provenance = "cosign"
 
 [[tools."aqua:zellij-org/zellij"]]
